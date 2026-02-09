@@ -1,5 +1,5 @@
 # progress: 
-https://youtu.be/ed8SzALpx1Q?t=1863
+https://youtu.be/ed8SzALpx1Q?t=6732
 # graphql:
 
 ![overview](images/overview.png "project overview")
@@ -12,6 +12,7 @@ npm install express
 npm install -g nodemon 
 npm install graphql express-graphql
 # run the app
+## start the server
 nodemon app _**OR**_ npx nodemon app 
 
 
@@ -24,6 +25,23 @@ email: mounifdev
 user: mounifdev_db_user
 password: rzSvOenZTT5ezs9s
 connectionString: mongodb+srv://mounifdev_db_user:rzSvOenZTT5ezs9s@cluster0.yjyzogg.mongodb.net/?appName=Cluster0
+
+### graphiql: allow to view and test queries
+
+# react
+![the react app](images/graphql-react.png "the react app")
+
+![project structure](images/peoject-structure.png "project structure")
+
+## react apollo
+![react apollo](images/react-apollo.png "react apollo")
+
+## apollo books
+![apollo books](images/apollo-books.png "apollo books")
+
+## start the client
+npm run start
+web: http://localhost:3000/
 
 # issues and solution
 
